@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Endless Grip</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bebas+Neue&family=Boogaloo&family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Galada&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <section id="start-screen" class="card">
+      <h1 class="title">Endless Grip</h1>
+      <form id="start-form">
+        <label>Player Name</label>
+        <input id="player-name" type="text" placeholder="Enter your name" />
+
+        <label>Girlfriend Name</label>
+        <input id="gf-name" type="text" placeholder="Enter girlfriend's name" />
+
+        <label>Player Strength: <span id="player-str-display" class="highlight">10</span></label>
+        <input id="player-str" type="range" min="1" max="40" value="10" />
+
+        <label>Girlfriend Strength: <span id="gf-str-display" class="highlight">10</span></label>
+        <input id="gf-str" type="range" min="1" max="30" value="10" />
+
+        <button type="submit" class="btn btn-orange">Start Game</button>
+      </form>
+    </section>
+
+    <section id="game-screen" class="card hidden">
+      <div class="top-bar">
+        <h2 id="daytime" class="text-orange"></h2>
+        <button id="restart-btn" class="btn btn-orange">Restart</button>
+      </div>
+
+      <div id="stats" class="stats"></div>
+
+      <div class="area-buttons">
+        <button id="indoors-btn" class="btn btn-orange">Indoors</button>
+        <button id="outdoors-btn" class="btn btn-purple">Outdoors</button>
+      </div>
+
+      <div id="subarea-buttons" class="actions"></div>
+      <div id="action-buttons" class="actions"></div>
+
+      <div id="log" class="log">
+        <h3 class="text-orange">Event Log</h3>
+        <div id="log-content"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
